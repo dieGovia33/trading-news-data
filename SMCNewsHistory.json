@@ -2,7 +2,7 @@
     {
         "title": "SMCNewsHistory v2 - ventanas High USD + feriados bancarios USD desde 2022-01-01 (HF CSV 2007-2025.04 + scrape web 2026-11-14T12:13:02Z + feriados fed 2026-11-14T21:38:34Z)",
         "country": "ZZZ",
-        "date": "2026-12-20T02:56:38Z",
+        "date": "2026-12-20T16:34:20Z",
         "impact": "Non-Economic",
         "forecast": "",
         "previous": ""
@@ -9523,6 +9523,22 @@
         "title": "Retail Sales m/m",
         "country": "USD",
         "date": "2026-12-16T13:30:00Z",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "Core PCE Price Index m/m",
+        "country": "USD",
+        "date": "2026-12-23T13:30:00Z",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "Final GDP q/q",
+        "country": "USD",
+        "date": "2026-12-23T13:30:00Z",
         "impact": "High",
         "forecast": "",
         "previous": ""
