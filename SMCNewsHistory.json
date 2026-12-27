@@ -2,7 +2,7 @@
     {
         "title": "SMCNewsHistory v2 - ventanas High USD + feriados bancarios USD desde 2022-01-01 (HF CSV 2007-2025.04 + scrape web 2026-11-14T12:13:02Z + feriados fed 2026-11-14T21:38:34Z)",
         "country": "ZZZ",
-        "date": "2026-12-27T03:35:37Z",
+        "date": "2026-12-27T17:38:59Z",
         "impact": "Non-Economic",
         "forecast": "",
         "previous": ""
@@ -9548,6 +9548,14 @@
         "country": "USD",
         "date": "2026-12-25T13:00:00Z",
         "impact": "Holiday",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "FOMC Meeting Minutes",
+        "country": "USD",
+        "date": "2026-12-30T19:00:00Z",
+        "impact": "High",
         "forecast": "",
         "previous": ""
     },
